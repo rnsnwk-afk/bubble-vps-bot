@@ -94,3 +94,7 @@ python -m tests.preview preview/        # скриншоты Mini App (демо-
 - действия с сервером и права на них;
 - адаптер Timeweb на фейковом сервере;
 - изоляция API между пользователями.
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
