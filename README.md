@@ -4,9 +4,13 @@
 
 **Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.**
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 </div>
+
+<p align="center"><a href="https://t.me/BubbleVpsRentBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleVpsRentBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleVpsRentBot">@BubbleVpsRentBot</a>. Открой Mini App кнопкой меню и «арендуй» сервер. Облако в демо-режиме: настоящие серверы не создаются, деньги не списываются.</p>
 
 <p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
 
