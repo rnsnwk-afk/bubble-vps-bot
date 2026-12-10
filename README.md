@@ -4,7 +4,7 @@
 
 **Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.**
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 </div>
 
