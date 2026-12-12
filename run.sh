@@ -15,7 +15,16 @@ if [ -n "${WEBAPP_URL:-}" ] || grep -qE '^WEBAPP_URL=.+' .env 2>/dev/null; then
 fi
 
 BOT=""; TUN=""; URL=""
-stop() { [ -n "$BOT" ] && kill "$BOT" 2>/dev/null; [ -n "$TUN" ] && kill "$TUN" 2>/dev/null; wait 2>/dev/null; }
+stop() {   # cloudflared's graceful shutdown can hang for minutes: give 15 s, then force
+  local p
+  for p in $BOT $TUN; do kill "$p" 2>/dev/null; done
+  for _ in $(seq 1 15); do
+    { [ -n "$BOT" ] && kill -0 "$BOT" 2>/dev/null; } || { [ -n "$TUN" ] && kill -0 "$TUN" 2>/dev/null; } || break
+    sleep 1
+  done
+  for p in $BOT $TUN; do kill -9 "$p" 2>/dev/null; done
+  wait 2>/dev/null
+}
 trap 'stop; exit 0' INT TERM
 log() { echo "$(date '+%F %T') supervisor: $*"; }
 healthy() { [ "$(curl -s -m 15 -o /dev/null -w '%{http_code}' "$URL/app/")" = 200 ]; }
