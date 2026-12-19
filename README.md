@@ -1,24 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Bubble VPS — Облачные серверы в Telegram">
+  </picture>
+</p>
 
-# Bubble VPS
+<p align="center">
+  <a href="https://t.me/BubbleVpsRentBot"><img src="docs/readme/demo-blue.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.**
+<p align="center"><strong>Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/BubbleVpsRentBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleVpsRentBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · Mini App · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleVpsRentBot">@BubbleVpsRentBot</a>. Открой Mini App кнопкой меню и «арендуй» сервер. Облако в демо-режиме: настоящие серверы не создаются, деньги не списываются.</p>
 
-<p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
-
-## Скриншоты
+## <a><img src="docs/readme/server.svg" width="35" alt="" align="absmiddle"></a>Скриншоты
 
 <p align="center"><img src="docs/screens.png" width="100%" alt="Mini App"></p>
 
-## Описание
+## <a><img src="docs/readme/server.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот с Mini App для продажи VPS: клиент выбирает тариф, локацию, ОС и срок, платит через Stars, СБП или CryptoBot, и сервер создаётся у провайдера автоматически. Управлять сервером можно прямо в приложении. Провайдер — **Timeweb Cloud** (REST API v1). Для показа есть демо-режим без настоящих серверов.
 
@@ -67,7 +69,9 @@
 2. Возьми id тарифов из `GET /api/v1/presets/servers` и пропиши их в `PLANS_JSON` (`presets` по локациям).
 3. Поставь `PROVIDER=timeweb`, задай `SECRET_KEY` и `DEMO_PAYMENTS=0`.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -77,7 +81,7 @@ cp .env.example .env
 
 `run.sh` раз в минуту проверяет публичный адрес и при обрыве поднимает новый туннель. Если задан свой домен в `WEBAPP_URL`, бот просто запускается.
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_vps    # 18 тестов
@@ -95,6 +99,17 @@ python -m tests.preview preview/        # скриншоты Mini App (демо-
 - адаптер Timeweb на фейковом сервере;
 - изоляция API между пользователями.
 
+<details>
+<summary>Баннер проекта</summary>
+
+<p align="center"><img src="docs/banner.png" width="720" alt="Bubble VPS"></p>
+
+</details>
+
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-blue.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-vps-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
